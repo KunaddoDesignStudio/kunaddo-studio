@@ -20,12 +20,22 @@ Kunaddo Design Studio is run by Jeremiah Alagbe, a web designer, front-end devel
 
 Squarespace Circle Silver Partner.
 
-## Portfolio (35 projects across 13 industries)
+## Portfolio (45 projects across 16 industries)
 
 Every project below has a full case study covering the brief, design decisions and intended value. Most link to a working website you can click through.
 
 | Project | Industry | Services | Live |
 |---|---|---|---|
+| [Boutique Pilates Studio Booking Journey and Shopify Migration](https://kunaddo-studio.pages.dev/work/pilates-studio-booking-migration/) | Healthcare & Wellness | Website design, UI/UX, Booking journeys, Website migration | [View site](https://pilates-studio-squarespace-concept.vercel.app/) |
+| [Fernmoor Capital Squarespace 7.0 to 7.1 Upgrade](https://kunaddo-studio.pages.dev/work/investment-firm-squarespace-upgrade/) | Finance & Insurance | Website redesign, Website migration, SEO | [View site](https://investment-site-71-upgrade-concept.vercel.app/) |
+| [Luxury Camper Van Instagram to Discovery Call Funnel](https://kunaddo-studio.pages.dev/work/camper-van-discovery-call-funnel/) | Hospitality & Travel | Website design, UI/UX, Booking journeys, Automation | [View site](https://camper-van-funnel-concept.vercel.app/) |
+| [Luxury Photo Booth Website Refresh](https://kunaddo-studio.pages.dev/work/photo-booth-website-refresh/) | Photography & Creative | Website redesign, UI/UX, SEO | [View site](https://snapshot-social-refresh-concept.vercel.app/) |
+| [Maison Velin Luxury Leather Goods Store](https://kunaddo-studio.pages.dev/work/luxury-leather-goods-store/) | Retail & Ecommerce | Website design, UI/UX, Ecommerce | [View site](https://maison-velin-leather.vercel.app/) |
+| [Coming Soon Landing Page for an Early Years Camp](https://kunaddo-studio.pages.dev/work/early-years-camp-coming-soon-page/) | Education & Training | Website design, Landing page, UI/UX | [View site](https://little-explorers-coming-soon.vercel.app/) |
+| [Membership Website for a Free Health Education Site](https://kunaddo-studio.pages.dev/work/membership-health-education-website/) | Healthcare & Wellness | Website design, UI/UX, Membership UX, Accessibility | [View site](https://open-door-membership-concept.vercel.app/) |
+| [Vale & Form Residential Architecture Website](https://kunaddo-studio.pages.dev/work/residential-architecture-website/) | Architecture & Design | Website design, UI/UX | [View site](https://vale-and-form-kunaddo.vercel.app/) |
+| [Luxury Tennis Retreat Brand Identity and Website](https://kunaddo-studio.pages.dev/work/luxury-tennis-retreat-brand-website/) | Hospitality & Travel | Brand identity, Website design, UI/UX | [View site](https://amberline-retreat-concept.vercel.app/) |
+| [Framehouse Studio Photo Processing Website](https://kunaddo-studio.pages.dev/work/photo-processing-studio-website/) | Photography & Creative | Website design, UI/UX, Interactive | [View site](https://framehouse-studio-kunaddo.vercel.app/) |
 | [Afterglow Live Concert Media Website](https://kunaddo-studio.pages.dev/work/concert-media-website/) | Photography & Creative | Website design, UI/UX, Interactive | [View site](https://afterglow-live-kunaddo.vercel.app/) |
 | [Cue & Co. Entertainment Marketing Website](https://kunaddo-studio.pages.dev/work/entertainment-marketing-website/) | Media & Publishing | Website design, UI/UX, Interactive | [View site](https://cue-and-co-kunaddo.vercel.app/) |
 | [Stillpoint Grove Therapist Practice Website](https://kunaddo-studio.pages.dev/work/therapist-practice-referral-website/) | Healthcare & Wellness | Website design, UI/UX, Booking journeys, Accessibility | [View site](https://stillpoint-grove-kunaddo.vercel.app/) |
